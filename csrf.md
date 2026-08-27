@@ -1,0 +1,5 @@
+- CSRF attack through cookie, when system use session through cookie 
+- it probaly send cookie for anomyous -> 
+- Spring security automatically enable and require CSRF token for request with PUT, POST, GET, ... protocol 
+- Spring security create CSRF token and manage automatically 
+- if we use jwt (not send through cookie) -> disable csrf 
